@@ -1,0 +1,16 @@
+account,ticker,name,asset_class,sector,quantity,price,cost_basis
+Taxable Brokerage,AAPL,Apple Inc.,Equity,Technology,400,228.50,61200
+Taxable Brokerage,MSFT,Microsoft Corp.,Equity,Technology,250,415.20,72500
+Taxable Brokerage,NVDA,NVIDIA Corp.,Equity,Technology,600,135.40,24000
+Taxable Brokerage,JPM,JPMorgan Chase & Co.,Equity,Financials,300,212.10,48000
+Taxable Brokerage,XOM,Exxon Mobil Corp.,Equity,Energy,350,118.30,43750
+Taxable Brokerage,VTI,Vanguard Total Stock Market ETF,Equity,Diversified,500,282.60,105000
+Roth IRA,VXUS,Vanguard Total Intl Stock ETF,Equity,Diversified,900,61.80,52200
+Roth IRA,QQQ,Invesco QQQ Trust,Equity,Technology,120,495.30,42000
+Roth IRA,BND,Vanguard Total Bond Market ETF,Fixed Income,Bonds,700,72.90,53900
+Traditional IRA,AGG,iShares Core US Aggregate Bond ETF,Fixed Income,Bonds,800,98.70,82400
+Traditional IRA,TLT,iShares 20+ Year Treasury Bond ETF,Fixed Income,Bonds,300,92.40,33000
+Traditional IRA,VNQ,Vanguard Real Estate ETF,Real Estate,Real Estate,400,89.20,34000
+Traditional IRA,GLD,SPDR Gold Shares,Commodity,Commodities,150,245.60,27000
+Private Investments,PE-FUND-II,Summit Growth Partners II (LP interest),Private Equity,Private Equity,1,310000,250000
+Cash,USD,Cash & Money Market,Cash,Cash,1,85000,85000
